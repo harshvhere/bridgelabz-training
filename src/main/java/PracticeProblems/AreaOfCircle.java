@@ -1,3 +1,5 @@
+package PracticeProblems;
+
 
 import java.util.Scanner;
 
@@ -16,3 +18,4 @@ public class AreaOfCircle {
         input.close();
     }
 }
+

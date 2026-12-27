@@ -1,3 +1,5 @@
+package PracticeProblems;
+
 
 import java.util.Scanner;
 
@@ -19,3 +21,4 @@ public class PerimeterOfRectangle {
         input.close();
     }
 }
+

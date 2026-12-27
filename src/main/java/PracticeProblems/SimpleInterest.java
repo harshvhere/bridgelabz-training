@@ -1,3 +1,5 @@
+package PracticeProblems;
+
 
 import java.util.Scanner;
 
@@ -22,3 +24,4 @@ public class SimpleInterest {
         input.close();
     }
 }
+
